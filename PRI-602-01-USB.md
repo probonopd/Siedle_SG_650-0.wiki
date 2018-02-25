@@ -1,11 +1,27 @@
 # Siedle PRI 602-01 USB Programming interface
 
-http://www.siedle.de/cms_dl/deDE/atid.7555/PRI-602-01-USB-Programmierinterface-USB.html
+## Official Siedle Documentation
 
-The programming interface PRI 602-… USB in a switch panel housing connects a Windows PC via the USB port to the __Siedle In-Home bus__ and the __Siedle Vario bus__ (note to manufacturer: since you are using Linux in some of your products it would be nice if you would offer your software for Linux, too and not assume everyone has Windows).
+* http://www.siedle.de/cms_dl/deDE/atid.7555/PRI-602-01-USB-Programmierinterface-USB.html
 
-BPS 650-0 software can be used with the USB Programming interface.
+The programming interface PRI 602-… USB in a switch panel housing connects a Windows PC via the USB port to the __Siedle In-Home bus__ and the __Siedle Vario bus__ 
+
+It is currently not know whether this product uses software licensed under the GNU General Public License.
 
 ## Hardware
 
-The driver suggests that __FTDI Chip__ FTDI CDM Drivers are used for this device
+* __FTDI Chip__ FTDI CDM drivers are used to access this device. Most likely it contains an FTDI Chip USB-to-serial bridge chip
+
+## Software
+
+* BPS 650-0 software can be used with the USB Programming interface. (Note to manufacturer: since you are using Linux in some of your products it would be nice if you would offer your software for Linux, too and not assume everyone has Windows).
+
+## Protocols
+
+* __Siedle In-Home-Bus__ seems to be proprietary and undocumented. Needs independent security research. (Note to the manufacturer, "security by obscurity" never works. Please document the Siedle In-Home-Bus.)
+* Compatible partial implementations seem to be available, e.g., from https://www.nello.io/
+* __Siedle Vario bus__
+
+## Developers
+
+* TBD
