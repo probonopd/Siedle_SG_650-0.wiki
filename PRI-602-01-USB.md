@@ -4,7 +4,7 @@
 
 * http://www.siedle.de/cms_dl/deDE/atid.7555/PRI-602-01-USB-Programmierinterface-USB.html
 
-The programming interface PRI 602-… USB in a switch panel housing connects a Windows PC via the USB port to the __Siedle In-Home bus__ and the __Siedle Vario bus__ 
+The programming interface PRI 602-… USB connects a Windows PC via the USB port to the __Siedle In-Home bus__ and the __Siedle Vario bus__.
 
 It is currently not know whether this product uses software licensed under the GNU General Public License.
 
