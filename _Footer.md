@@ -1,1 +1,1 @@
-This is not an official wiki of S. Siedle & Söhne Telefon- und Telegrafenwerke OHG is not affiliated in any way with the manufacturer. (Note to the manufacturer, you are welcome to contribute.)
+This is not an official wiki of S. Siedle & Söhne Telefon- und Telegrafenwerke OHG is not affiliated in any way with the manufacturer. (Note to the manufacturer, you are welcome to contribute.) All information in this wiki is provided AS-IS, needs to be confirmed by your own original research. It is provided merely in the hope that it may be useful. Use it at YOUR OWN RISK.
