@@ -14,4 +14,4 @@ Ta, Tb carry 27,5 V DC at 500 mA according to https://www.siedle.de/xs_db/DOKUME
 
 ## History
 
-The former name of the In-Home-Bus seems to be Siedle-YR-System-Bus.
+The former name of the In-Home-Bus seems to be Siedle-YR-System-Bus. `Yr` is hence probably related to the In-Home-Bus.
