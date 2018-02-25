@@ -2,6 +2,8 @@
 
 The Siedle Vario-Bus is proprietary and undocumented. Needs independent security research. (Note to the manufacturer, "security by obscurity" never works. Please document the Siedle Vario-Bus.)
 
+According to http://www.siedle.de/xs_db/DOKUMENT_DB/www/Produktinformationen/DCIP_650_DE_237157.pdf, the information on the Vario-Bus is transmitted via the [RS485](https://en.wikipedia.org/wiki/RS-485) protocol.
+
 ## Connections
 
 | Connector | Usage |
