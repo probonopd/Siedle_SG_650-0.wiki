@@ -15,7 +15,7 @@ Source: http://www.siedle.de/xs_db/DOKUMENT_DB/www/Produktinformationen/PRI_602-
 
 ## Protocol
 
-Source: https://www.mikrocontroller.net/topic/428823
+Source: https://www.mikrocontroller.net/topic/428823. Grateful acknowledgment is made to Jan S.
 
 ### Basics
 
