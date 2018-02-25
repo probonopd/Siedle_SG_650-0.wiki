@@ -14,13 +14,16 @@ It is currently not know whether this product uses software licensed under the G
 
 ## Software
 
-* BPS 650-0 software can be used with the USB Programming interface. (Note to manufacturer: since you are using Linux in some of your products it would be nice if you would offer your software for Linux, too and not assume everyone has Windows).
+* BPS 650-0 software can be used with the USB Programming interface to access the __Siedle In-Home-Bus__ 
+* PRS 602-... software can be used with the USB Programming interface to access the __Siedle Vario-Bus__ 
 
-## Protocols
+(Note to manufacturer: since you are using Linux in some of your products it would be nice if you would offer your software for Linux, too and not assume everyone has Windows)
+
+Protocols
 
 * __Siedle In-Home-Bus__ seems to be proprietary and undocumented. Needs independent security research. (Note to the manufacturer, "security by obscurity" never works. Please document the Siedle In-Home-Bus.)
 * Compatible partial implementations seem to be available, e.g., from https://www.nello.io/
-* __Siedle Vario bus__
+* __Siedle Vario-Bus__
 
 ## Developers
 
