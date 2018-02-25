@@ -1,4 +1,4 @@
-# Welcome to the Siedle  wiki
+# Welcome to the Siedle wiki
 
 You are welcome to edit this wiki with useful information about Siedle products and open source software contained therein.
 
