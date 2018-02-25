@@ -13,7 +13,7 @@ It is currently not know whether this product uses software licensed under the G
 * __FTDI Chip__ FTDI CDM drivers are used to access this device. Most likely it contains an FTDI Chip USB-to-serial bridge chip
 * Dates back to 2006 according to http://www.siedle.de/xs_db/DOKUMENT_DB/www/Konformitaetserklaerung/P/PRI_602_Programmier_Interface_Konform_Erkl.pdf
 ## Software
-
+* The ZBVG 650-... is plugged into bus line rectifier BNG 650-... .
 * BPS 650-0 software can be used with the USB Programming interface to access the __Siedle In-Home-Bus__ 
 * PRS 602-... software can be used with the USB Programming interface to access the __Siedle Vario-Bus__ 
 
