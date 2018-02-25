@@ -1,6 +1,6 @@
 # Siedle Vario-Bus
 
-The Siedle Vario-Bus is proprietary and undocumented. Needs independent security research. (Note to the manufacturer, "security by obscurity" never works. Please document the Siedle In-Home-Bus.)
+The Siedle Vario-Bus is proprietary and undocumented. Needs independent security research. (Note to the manufacturer, "security by obscurity" never works. Please document the Siedle Vario-Bus.)
 
 ## Connections
 
