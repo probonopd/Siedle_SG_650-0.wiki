@@ -1,4 +1,4 @@
-# PRI 602-01 USB Programming interface
+# Siedle PRI 602-01 USB Programming interface
 
 http://www.siedle.de/cms_dl/deDE/atid.7555/PRI-602-01-USB-Programmierinterface-USB.html
 
