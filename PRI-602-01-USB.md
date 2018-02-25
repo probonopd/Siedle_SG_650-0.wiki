@@ -11,7 +11,7 @@ It is currently not know whether this product uses software licensed under the G
 ## Hardware
 
 * __FTDI Chip__ FTDI CDM drivers are used to access this device. Most likely it contains an FTDI Chip USB-to-serial bridge chip
-
+* Dates back to 2002 according to http://www.siedle.de/xs_db/DOKUMENT_DB/www/Konformitaetserklaerung/P/PRI_602_Programmier_Interface_Konform_Erkl.pdf
 ## Software
 
 * BPS 650-0 software can be used with the USB Programming interface to access the __Siedle In-Home-Bus__ 
