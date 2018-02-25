@@ -24,7 +24,7 @@ The Siedle Vario Bus is an RS485 interface. Terminal "Da" is the positive signal
 All packets are introduced with `STX 0x02` and are terminated with `ETX 0x03`. If the values `0x03` or `0x10` are present in the user data, these values are prefixed `DLE 0x10`. The only exception is `ACK 
 0c06` from [COM 611](https://www.siedle.de/cms_dl/deDE/atid.7518/COM-611-02-W-Codeschloss-Modul.html), which is sent in response to the beep command.
 
-Address broadcasts, startup messages from [COM 611](https://www.siedle.de/cms_dl/deDE/atid.7518/COM-611-02-W-Codeschloss-Modul.html)
+### Address broadcasts, startup messages from [COM 611](https://www.siedle.de/cms_dl/deDE/atid.7518/COM-611-02-W-Codeschloss-Modul.html)
 
 ```
 STX; Source address; 0x02; Source address; 0x00; Checksum; ETX
